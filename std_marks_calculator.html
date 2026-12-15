@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        body{
+            background-color: blanchedalmond;
+
+        }
+        h1{
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        div{
+            border: 2px solid brown;
+            border-radius: 30px;
+            background-color: wheat;
+            padding: 30px;
+            width: 350px;
+            margin: auto;
+        }
+        label{
+            display: block;
+            margin: 10px 0;
+        }
+        #name,#py,#j,#wt{
+            margin: 10px auto;
+            padding: 10px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        button{
+            margin-left: 75px;
+            background-color: brown;
+            color: white;
+            padding: 12px 50px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            
+        }
+        button:hover{
+            background-color: darkred;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Marks Grading System</h1>
+    <div>
+    <input type="text" placeholder="Enter Student Name" id="name" required><br><br>
+    <label>Python</label>
+    <input type="number" placeholder="Enter Marks" id="py"><br><br>
+    <label>Java</label>
+    <input type="number" placeholder="Enter Marks" id="j"><br><br>
+    <label>Web Technology</label>
+    <input type="number" placeholder="Enter Marks" id="wt"><br><br>
+    <button onclick="cal()">Calculate Total</button>
+    <p id="r"></p>
+    </div>
+    <script>
+        function cal(){
+            let n=(document.getElementById("name").value);
+            let p1=Number(document.getElementById("py").value);
+            let j1=Number(document.getElementById("j").value);
+            let w1=Number(document.getElementById("wt").value);
+            let t=p1+j1+w1;
+            let a=t/3;
+            let g;
+            if(p1>100 || j1>100 || w1>100 || p1<0 || j1<0 || w1<0){
+                document.getElementById("r").innerHTML="Invalid Marks";
+                return;
+            }
+
+            if(n==""){
+                document.getElementById("r").innerHTML="Please Enter Student Name";
+                return;
+            }
+
+            if(a>=90){
+            g="A+";
+        }
+        else if(a>=80){
+            g="A";
+        }
+        else if(a>=70){
+            g="B";
+        }
+        else if(a>=60){
+           g="C";
+        }
+        else if(a>=35){
+            g="D"
+        }
+        else{
+            g="Fail"
+        }
+        document.getElementById("r").innerHTML=
+            "<b>Student Name: </b>"+n+"<br><b>Total: </b>"+t+"<br><b>Average: </b>"+a+"<br><b>Grade: </b>"+g;
+        console.log("Student Name: "+n)
+        console.log("Total: "+t)
+        console.log("Average: "+a)
+        console.log("Grade: "+g)
+
+        }
+        
+    </script>
+</body>
+</html>

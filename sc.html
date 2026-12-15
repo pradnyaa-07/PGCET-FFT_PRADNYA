@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense tracker</title>
+    <style>
+        h1{
+            text-align: center;
+            color: darkblue;
+        }
+        h2{
+            text-align: center;
+            padding-bottom: 500px;
+        }
+        body{
+            background-color: lightblue;
+
+        }
+        .c1{
+            border: 2px solid blue;
+            width: 300px;
+            height: 400px;
+            margin: auto;
+            border-radius: 8px;
+        }
+        #i1{
+            display: block;
+            margin-left: 65px;
+            margin-bottom: 20px;
+        }
+        #i2{
+            display: block;
+            margin-left: 65px;
+            margin-bottom: 20px;
+        }
+        #cat{
+            display: block;
+            margin-left: 110px;
+            margin-bottom: 20px;
+        }
+        button{
+            margin-left: 103px;
+            background-color: cadetblue;
+        }
+        button:hover{
+            cursor: pointer;
+            background-color: lightseagreen;
+        }
+        label{
+            display: block;
+            margin-left: 100px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Expense Tracker</h1>
+    <div class="c1">
+        <input type="text" id="i1" placeholder="What kind of Expense">
+    <input type="number" id="i2" placeholder="Expense Amount">
+    <label>Select Category</label>
+    <select id="cat">
+        <option value="f">Food</option>
+        <option value="t">Travel</option>
+        <option value="s">Shopping</option>
+        <option value="e">Education</option>
+        <option value="o">Others</option>
+    </select>
+    <button id="ae" onclick="expense()">Add Expense</button>
+    <p id="r"></p>
+    <p id="blance"></p>
+    </div>
+    <div id="display">
+        <h2>Expense Details</h2>
+    </div>
+    <script>
+        let b=2000;
+        function expense(){
+            let n= document.getElementById("i1").value;
+            let a= Number(document.getElementById("i2").value);
+            let sc= document.getElementById("cat").value;
+            document.getElementById("r").innerHTML="Expense name: "+n+"Expense Amount: "+a+"Selected Category: "+sc;
+            let t=+a;
+            let balance=b-t;
+            if(a<=b){
+                document.getElementById("r").innerHTML="Within Budget"
+            }
+            else if(a>b){
+                document.getElementById("r").innerHTML="Budget exceeded"
+            }
+            else{
+                document.getElementById("r").innerHTML="invalid"
+            }
+        }
+    </script>
+</body>
+</html>
