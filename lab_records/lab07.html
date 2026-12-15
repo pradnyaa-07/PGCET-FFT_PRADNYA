@@ -1,0 +1,67 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> 
+<title>Reusable Components</title> 
+<style> 
+*{
+    font-family: monospace;
+}
+body { 
+padding: 30px; 
+} 
+.container { 
+display: flex; 
+gap: 20px; 
+flex-wrap: wrap; 
+} 
+.card { 
+width: 220px; 
+padding: 20px; 
+border: 2px solid #ccc; 
+border-radius: 8px; 
+font-size: 14px;
+} 
+</style> 
+</head> 
+<body> 
+<h2 style="font-size: 30px;">Course Components</h2> 
+<div id="courseContainer" class="container"></div> 
+<script> 
+function createCard(title, description) { 
+const card = document.createElement("div"); 
+card.className = "card"; 
+card.innerHTML = ` 
+<h3>${title}</h3> 
+<p>${description}</p> 
+<button>Learn More</button> 
+`; 
+return card; 
+} 
+const courses = [ 
+{ 
+title: "HTML", 
+description: "Learn webpage structure." 
+}, 
+{ 
+    title: "CSS", 
+description: "Learn webpage styling." 
+}, 
+{ title: "JavaScript", 
+description: "Learn webpage interactivity." 
+} 
+]; 
+
+
+const container = 
+document.getElementById("courseContainer"); 
+courses.forEach(function(course) { 
+const component = 
+createCard(course.title, course.description); 
+container.appendChild(component); 
+}); 
+</script> 
+</body> 
+</html> 

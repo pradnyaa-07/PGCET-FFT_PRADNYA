@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  form {
+    width: 450px;
+    max-width: 100%;
+    margin: auto;
+  }
+
+  label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+
+  /* Full width only for text-like fields */
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  select,
+  textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+  }
+
+  /* Radio and checkbox groups */
+  .group {
+    margin-bottom: 15px;
+  }
+
+  .group label.option {
+    display: inline-block;
+    font-weight: normal;
+    margin-right: 15px;
+  }
+
+  .group input[type="radio"],
+  .group input[type="checkbox"] {
+    width: auto;
+    margin: 0 4px 0 0;
+    vertical-align: middle;
+  }
+
+  button {
+    padding: 10px 20px;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<h1>Student Registration Form</h1>
+
+<form>
+  <label for="name">Student Name:</label>
+  <input type="text" id="name" required>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" required>
+
+  <label for="password">Password:</label>
+  <input type="password" id="password" required minlength="6">
+
+  <label>Gender:</label>
+  <div class="group">
+    <label class="option"><input type="radio" name="gender" value="Male"> Male</label>
+    <label class="option"><input type="radio" name="gender" value="Female"> Female</label>
+  </div>
+
+  <label for="course">Course:</label>
+  <select id="course">
+    <option>MCA</option>
+    <option>BCA</option>
+    <option>M.Tech</option>
+  </select>
+
+  <label>Skills:</label>
+  <div class="group">
+    <label class="option"><input type="checkbox"> HTML</label>
+    <label class="option"><input type="checkbox"> CSS</label>
+    <label class="option"><input type="checkbox"> JavaScript</label>
+  </div>
+
+  <label for="address">Address:</label>
+  <textarea id="address" rows="4"></textarea>
+
+  <button type="submit">Register</button>
+</form>
+
+</body>
+</html>

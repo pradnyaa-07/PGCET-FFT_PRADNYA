@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Department Website</title>
+
+    <!-- Link CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="top">
+        <h1>Professional Department Website</h1>
+        <p>Department Event Website (MCA & BCA)</p>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav aria-label="Main">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#venue">Venue</a></li>
+            <li><a href="#guests">Guests</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home">
+            <div class="wrap home-grid">
+
+                <div>
+                    <h2>Welcome to our annual department fest</h2>
+
+                    <p class="lead">
+                        A day of music, art and dance organised by the MCA
+                        and BCA departments. Students from both programmes
+                        compete, perform and celebrate together, with our
+                        faculty and invited guests as the audience.
+                    </p>
+
+                    <p>
+                        Pick an event, register below, and bring your
+                        friends along. Entry is free for all registered students.
+                    </p>
+                </div>
+
+                <!-- REGISTRATION FORM -->
+                <form id="reg">
+                    <h3>Register now</h3>
+
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" required autocomplete="name">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required autocomplete="email">
+
+                    <label for="course">Programme</label>
+                    <select id="course" required>
+                        <option value="">Select</option>
+                        <option>MCA</option>
+                        <option>BCA</option>
+                    </select>
+
+                    <label for="ev">Event</label>
+                    <select id="ev" required>
+                        <option value="">Select</option>
+                        <option>Singing</option>
+                        <option>Drawing</option>
+                        <option>Dance</option>
+                    </select>
+
+                    <button type="submit">Register</button>
+
+                    <p id="msg" role="status"></p>
+                </form>
+
+            </div>
+        </section>
+
+        <!-- EVENTS SECTION -->
+        <section id="events">
+            <div class="wrap">
+
+                <h2>Events</h2>
+
+                <p class="lead">
+                    Three competitions open to all MCA and BCA students.
+                </p>
+
+                <div class="events">
+
+                    <article class="card">
+                        <div class="icon">🎤</div>
+                        <h3>Singing</h3>
+                        <p>
+                            Solo performance, up to four minutes.
+                            Karaoke tracks allowed.
+                        </p>
+                        <small>10:00 AM, Main auditorium</small>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon">🎨</div>
+                        <h3>Drawing</h3>
+                        <p>
+                            On-the-spot sketching on a theme announced
+                            at the start. Materials provided.
+                        </p>
+                        <small>11:30 AM, Seminar hall</small>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon">💃</div>
+                        <h3>Dance</h3>
+                        <p>
+                            Solo or group of up to six. Any style,
+                            up to five minutes.
+                        </p>
+                        <small>2:00 PM, Main auditorium</small>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- VENUE SECTION -->
+        <section id="venue">
+            <div class="wrap venue">
+
+                <div>
+                    <h2>Venue</h2>
+
+                    <p class="lead">
+                        Main Auditorium, Alliance University campus,
+                        Chandapura–Anekal Main Road, Bengaluru.
+                        Replace this with your own venue details.
+                    </p>
+
+                    <p>
+                        Parking is available at the campus entrance.
+                        Please arrive 30 minutes before your event.
+                    </p>
+
+                    <a class="btn"
+                       href="https://www.google.com/maps/search/?api=1&query=Alliance+University+Bengaluru"
+                       target="_blank"
+                       rel="noopener">
+                        Open in Google Maps
+                    </a>
+                </div>
+
+                <!-- MAP -->
+                <div class="map">
+                    <svg viewBox="0 0 400 280"
+                         role="img"
+                         aria-label="Simple map showing the venue">
+
+                        <rect class="land" width="400" height="280"/>
+
+                        <rect class="park" x="30" y="30"
+                              width="110" height="70" rx="8"/>
+
+                        <rect class="park" x="270" y="170"
+                              width="100" height="80" rx="8"/>
+
+                        <path class="road"
+                              d="M0 140H400M200 0V280M0 60L400 220"
+                              stroke-width="14"
+                              fill="none"/>
+
+                        <path d="M200 70c-18 0-32 14-32 32
+                                 0 24 32 58 32 58s32-34 32-58
+                                 c0-18-14-32-32-32z"
+                              fill="#d6372f"/>
+
+                        <circle cx="200" cy="102" r="11" fill="#fff"/>
+
+                        <text x="200" y="196"
+                              text-anchor="middle"
+                              font-size="15"
+                              font-weight="700"
+                              fill="currentColor">
+                            Main Auditorium
+                        </text>
+
+                    </svg>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- GUESTS SECTION -->
+        <section id="guests">
+            <div class="wrap">
+
+                <h2>Guests</h2>
+
+                <p class="lead">
+                    Our heads of department will inaugurate the event
+                    and judge the finals.
+                </p>
+
+                <div class="guests">
+
+                    <article class="card guest">
+                        <div class="avatar">HM</div>
+                        <h3>Dr. Name Surname</h3>
+                        <p class="role">HOD, MCA Department</p>
+                        <a href="https://www.linkedin.com/"
+                           target="_blank" rel="noopener">
+                            LinkedIn profile
+                        </a>
+                    </article>
+
+                    <article class="card guest">
+                        <div class="avatar">HB</div>
+                        <h3>Dr. Name Surname</h3>
+                        <p class="role">HOD, BCA Department</p>
+                        <a href="https://www.linkedin.com/"
+                           target="_blank" rel="noopener">
+                            LinkedIn profile
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- AWARDS SECTION -->
+        <section id="awards">
+            <div class="wrap">
+
+                <h2>Awards</h2>
+
+                <p class="lead">
+                    Prize money for each event. Winners also receive a certificate.
+                </p>
+
+                <div class="awards">
+
+                    <div class="prize">
+                        <div class="medal">🥈</div>
+                        <h3>Second prize</h3>
+                        <p class="amt">₹3,000</p>
+                    </div>
+
+                    <div class="prize first">
+                        <div class="medal">🥇</div>
+                        <h3>First prize</h3>
+                        <p class="amt">₹5,000</p>
+                    </div>
+
+                    <div class="prize">
+                        <div class="medal">🥉</div>
+                        <h3>Third prize</h3>
+                        <p class="amt">₹2,000</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER / CONTACT -->
+    <footer id="contact">
+        <div class="wrap">
+
+            <div class="cols">
+
+                <div>
+                    <h3>Contact</h3>
+                    <p>Department of Computer Applications</p>
+                    <p>Alliance University, Bengaluru</p>
+                </div>
+
+                <div>
+                    <h3>Get in touch</h3>
+                    <p>
+                        Email:
+                        <a href="mailto:events@example.edu">
+                            events@example.edu
+                        </a>
+                    </p>
+                    <p>Phone: +91 98765 43210</p>
+                </div>
+
+                <div>
+                    <h3>Coordinators</h3>
+                    <p>MCA: Student Name</p>
+                    <p>BCA: Student Name</p>
+                </div>
+
+            </div>
+
+            <p class="copy">
+                © 2026 Professional Department Website. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT FOR REGISTRATION -->
+    <script>
+        document.getElementById('reg').addEventListener('submit', function(e) {
+
+            e.preventDefault();
+
+            var n = document.getElementById('name').value.trim();
+            var ev = document.getElementById('ev').value;
+
+            document.getElementById('msg').textContent =
+                'Thank you, ' + n + '. You’re registered for ' + ev + '.';
+
+            this.reset();
+
+        });
+    </script>
+
+</body>
+</html>

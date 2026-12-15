@@ -1,0 +1,58 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> 
+<title>State Management</title> 
+<style> 
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+body {  
+text-align: center; 
+margin-top: 60px; 
+} 
+button { 
+padding: 10px 20px; 
+margin: 10px; 
+cursor: pointer; 
+border-radius: 10px;
+font-size: medium;
+} 
+#count { 
+font-size: 30px; 
+margin: 20px; 
+} 
+</style> 
+</head> 
+<body> 
+<h2>Student Counter</h2> 
+<div id="count">0</div> 
+<button id="increase">Increase</button> 
+<button id="decrease">Decrease</button> 
+<script> 
+let studentCount = 0; 
+function displayCount(value) { 
+document.getElementById("count") 
+.textContent = value; 
+} 
+function updateState(change) { 
+studentCount = studentCount + change; 
+if (studentCount < 0) { 
+studentCount = 0; 
+} 
+displayCount(studentCount); 
+} 
+document.getElementById("increase") 
+.addEventListener("click", function() { 
+updateState(1); 
+}); 
+document.getElementById("decrease") 
+.addEventListener("click", function() { 
+updateState(-1); 
+}); 
+</script> 
+</body> 
+</html> 
